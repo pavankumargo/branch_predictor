@@ -1,0 +1,27 @@
+predictor: tournament (9222 bits)
+trace                            branches  mispredicts  accuracy     MPKI
+alternate.trace.gz                1000000        50044    95.00%   10.011
+biased.trace.gz                   1000000        74913    92.51%   14.986
+correlated.trace.gz               1000000       162559    83.74%   32.522
+large.trace.gz                    1000000       383131    61.69%   76.651
+loops.trace.gz                    1000000        73981    92.60%   14.789
+mixed.trace.gz                    1000000       174095    82.59%   34.817
+average MPKI: 30.629
+predictor: tournament (18438 bits)
+trace                            branches  mispredicts  accuracy     MPKI
+alternate.trace.gz                1000000        48349    95.17%    9.672
+biased.trace.gz                   1000000        65231    93.48%   13.049
+correlated.trace.gz               1000000       148951    85.10%   29.800
+large.trace.gz                    1000000       379870    62.01%   75.998
+loops.trace.gz                    1000000        57455    94.25%   11.486
+mixed.trace.gz                    1000000       152290    84.77%   30.456
+average MPKI: 28.410
+predictor: tournament (36870 bits)
+trace                            branches  mispredicts  accuracy     MPKI
+alternate.trace.gz                1000000        45526    95.45%    9.107
+biased.trace.gz                   1000000        64701    93.53%   12.943
+correlated.trace.gz               1000000       134510    86.55%   26.911
+large.trace.gz                    1000000       363348    63.67%   72.693
+loops.trace.gz                    1000000        56442    94.36%   11.283
+mixed.trace.gz                    1000000       134633    86.54%   26.925
+average MPKI: 26.644

@@ -1,0 +1,54 @@
+predictor: gshare (1028 bits)
+trace                            branches  mispredicts  accuracy     MPKI
+alternate.trace.gz                1000000       160835    83.92%   32.175
+biased.trace.gz                   1000000       171306    82.87%   34.268
+correlated.trace.gz               1000000       161573    83.84%   32.325
+large.trace.gz                    1000000       422853    57.71%   84.598
+loops.trace.gz                    1000000       114818    88.52%   22.953
+mixed.trace.gz                    1000000       291564    70.84%   58.309
+average MPKI: 44.105
+predictor: gshare (2052 bits)
+trace                            branches  mispredicts  accuracy     MPKI
+alternate.trace.gz                1000000       144457    85.55%   28.898
+biased.trace.gz                   1000000       129624    87.04%   25.930
+correlated.trace.gz               1000000       139494    86.05%   27.908
+large.trace.gz                    1000000       425492    57.45%   85.126
+loops.trace.gz                    1000000        96432    90.36%   19.277
+mixed.trace.gz                    1000000       230572    76.94%   46.112
+average MPKI: 38.875
+predictor: gshare (4100 bits)
+trace                            branches  mispredicts  accuracy     MPKI
+alternate.trace.gz                1000000       142892    85.71%   28.585
+biased.trace.gz                   1000000        98559    90.14%   19.716
+correlated.trace.gz               1000000       134423    86.56%   26.893
+large.trace.gz                    1000000       429237    57.08%   85.875
+loops.trace.gz                    1000000        84952    91.50%   16.982
+mixed.trace.gz                    1000000       192748    80.73%   38.547
+average MPKI: 36.100
+predictor: gshare (8196 bits)
+trace                            branches  mispredicts  accuracy     MPKI
+alternate.trace.gz                1000000       128773    87.12%   25.761
+biased.trace.gz                   1000000        86837    91.32%   17.371
+correlated.trace.gz               1000000       133615    86.64%   26.732
+large.trace.gz                    1000000       426737    57.33%   85.375
+loops.trace.gz                    1000000        84954    91.50%   16.983
+mixed.trace.gz                    1000000       162720    83.73%   32.542
+average MPKI: 34.127
+predictor: gshare (16388 bits)
+trace                            branches  mispredicts  accuracy     MPKI
+alternate.trace.gz                1000000       103267    89.67%   20.658
+biased.trace.gz                   1000000        80351    91.96%   16.074
+correlated.trace.gz               1000000       133615    86.64%   26.732
+large.trace.gz                    1000000       406086    59.39%   81.243
+loops.trace.gz                    1000000        79751    92.02%   15.943
+mixed.trace.gz                    1000000       151315    84.87%   30.261
+average MPKI: 31.818
+predictor: gshare (32772 bits)
+trace                            branches  mispredicts  accuracy     MPKI
+alternate.trace.gz                1000000       103270    89.67%   20.659
+biased.trace.gz                   1000000        72783    92.72%   14.560
+correlated.trace.gz               1000000       133615    86.64%   26.732
+large.trace.gz                    1000000       363652    63.63%   72.754
+loops.trace.gz                    1000000        76418    92.36%   15.276
+mixed.trace.gz                    1000000       141833    85.82%   28.365
+average MPKI: 29.724
